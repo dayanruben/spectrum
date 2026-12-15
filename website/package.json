@@ -10,5 +10,12 @@
   },
   "devDependencies": {
     "docusaurus": "^1.13.0"
+  },
+  "resolutions": {
+    "cross-spawn": "6.0.10",
+    "form-data": "2.5.7",
+    "json-schema": "0.4.0",
+    "loader-utils": "1.4.2",
+    "shell-quote": "1.11.0"
   }
 }
